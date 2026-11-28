@@ -123,7 +123,7 @@ button:disabled {
   width: 36px;
   height: 36px;
   border-radius: 11px;
-  background: linear-gradient(135deg, #2148bd, #4a76ff);
+  background: linear-gradient(135deg, #2148bd, #3969ff);
   color: white;
   font-weight: 800;
 }
@@ -1299,7 +1299,7 @@ button:disabled {
 
 .pagination-button.active {
   border-color: transparent;
-  background: linear-gradient(135deg, #2c59f4, #4c78ff);
+  background: linear-gradient(135deg, #2c59f4, #3969ff);
   color: white;
   box-shadow: 0 12px 24px rgba(52, 98, 255, 0.22);
 }
@@ -2671,7 +2671,7 @@ button:disabled {
 .knowledge-actions button {
   padding: 10px 14px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #2c59f4, #4c78ff);
+  background: linear-gradient(135deg, #2c59f4, #3969ff);
   color: white;
 }
 
